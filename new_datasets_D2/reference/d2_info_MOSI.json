@@ -1,0 +1,35 @@
+{
+  "dataset": "MOSI",
+  "modalities": [
+    "text",
+    "audio",
+    "vision"
+  ],
+  "dims": [
+    300,
+    5,
+    20
+  ],
+  "n": {
+    "train": 1284,
+    "val": 229,
+    "test": 686
+  },
+  "classes": {
+    "train": [
+      552,
+      732
+    ],
+    "val": [
+      92,
+      137
+    ],
+    "test": [
+      379,
+      307
+    ]
+  },
+  "raw_file": "mosi_data.pkl",
+  "raw_sha256": "1a113ad5edc8b9b625a7e29e6b94a97ecade70494c4e022d9f7ba5affca3bbdc",
+  "script_sha256": "a99b0aec33bfd34d11864e95db4d76e8410370bc7f51cc4c94d43cd6528bcdfb"
+}

@@ -1,0 +1,35 @@
+{
+  "dataset": "MOSEI",
+  "modalities": [
+    "text",
+    "audio",
+    "vision"
+  ],
+  "dims": [
+    300,
+    74,
+    35
+  ],
+  "n": {
+    "train": 16265,
+    "val": 1869,
+    "test": 4643
+  },
+  "classes": {
+    "train": [
+      4721,
+      11544
+    ],
+    "val": [
+      505,
+      1364
+    ],
+    "test": [
+      1345,
+      3298
+    ]
+  },
+  "raw_file": "mosei_senti_data.pkl",
+  "raw_sha256": "31007381c01dd346945ed8a64c7321239de5aaf1ef05bf112e952848a823186d",
+  "script_sha256": "a99b0aec33bfd34d11864e95db4d76e8410370bc7f51cc4c94d43cd6528bcdfb"
+}

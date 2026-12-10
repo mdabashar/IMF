@@ -1,0 +1,35 @@
+{
+  "dataset": "URFUNNY",
+  "modalities": [
+    "text",
+    "audio",
+    "vision"
+  ],
+  "dims": [
+    300,
+    81,
+    371
+  ],
+  "n": {
+    "train": 8074,
+    "val": 1034,
+    "test": 1058
+  },
+  "classes": {
+    "train": [
+      4032,
+      4042
+    ],
+    "val": [
+      515,
+      519
+    ],
+    "test": [
+      536,
+      522
+    ]
+  },
+  "raw_file": "humor.pkl",
+  "raw_sha256": "def2e5f19e50d7b18fba6c9f73d8f74d788e55845758803f40c0c178b56355c8",
+  "script_sha256": "a99b0aec33bfd34d11864e95db4d76e8410370bc7f51cc4c94d43cd6528bcdfb"
+}

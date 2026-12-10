@@ -1,0 +1,5 @@
+data/*/
+!data/prepare_d2.py
+runs/
+tasks_*.txt
+__pycache__/
