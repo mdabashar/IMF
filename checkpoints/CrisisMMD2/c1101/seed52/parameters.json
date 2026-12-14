@@ -1,0 +1,26 @@
+{
+  "dataset": "CrisisMMD2",
+  "checkpoint": "run_00_val_best.pt",
+  "d2": false,
+  "fold": null,
+  "prediction_provenance": "fresh inference from original checkpoint",
+  "args": {
+    "seed": "52",
+    "lr": "0.004",
+    "blr": "1.2499999999999999e-05",
+    "numFirst": "1",
+    "numSec": "1",
+    "nepochs": "120",
+    "length": "128",
+    "functionalp": "0.3",
+    "ratio": "0.3",
+    "bnnp": "0.3",
+    "nForwardPasses": "3",
+    "earlyStop": "300",
+    "scheduler": "6",
+    "meta-batch-size": "4"
+  },
+  "row_index": "position in the saved prediction array",
+  "args_source": "retune_c1101_s52.aqua",
+  "checkpoint_selection": "val_best"
+}

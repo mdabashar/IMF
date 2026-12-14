@@ -1,0 +1,25 @@
+{
+  "dataset": "URFUNNY",
+  "checkpoint": "retrained/checkpoint.pt",
+  "d2": true,
+  "fold": null,
+  "prediction_provenance": "retrained checkpoint evaluation",
+  "args": {
+    "ds": "URFUNNY",
+    "model": "imf",
+    "lr": 0.0003,
+    "H": 64,
+    "epochs": 150,
+    "T": 5,
+    "blr": 0.3,
+    "ratio": 0.3,
+    "bs": 64,
+    "seed": 3,
+    "eval": "test",
+    "threads": 2,
+    "select": "best_val"
+  },
+  "row_index": "prepared dataset index",
+  "args_source": "config.json",
+  "checkpoint_selection": "best_val"
+}
